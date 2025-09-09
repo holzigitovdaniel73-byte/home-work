@@ -1,0 +1,139 @@
+.resault{
+  display: flex; 
+  justify-content:start; 
+  align-items: center;
+   width: 1440px;
+  height: 100%;
+  background-image:url("./99px_ru_animacii_39673_cvetushie_vetki_sakuri_na_fone_nochnogo_neba_s.gif") ;
+     height: 100vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+  flex-wrap: wrap;
+  gap: 40px;
+  margin:0  auto;
+}
+.fatima{
+    width:300px ;
+    height:350px ;
+   border-radius: 10px;
+    
+    background-color:#fff;
+    
+}
+.fatima img{
+    width:300px ;
+    height: 200px;
+    border-radius:10px ;
+    position: relative;
+}
+.card{
+    display: flex;
+    justify-content:space-around ;
+}
+
+
+.card2{
+    display: flex;
+    justify-content:space-around ;
+}
+
+.update{
+    width: 90px;
+    height: 50px;
+    background-color: rgb(23, 150, 9);
+    color:#fff ;
+    border-radius: 10px;
+}
+.delete{
+    width: 90px;
+    height: 50px;
+    background-color: red;
+    color:#fff ;
+     border-radius: 10px;
+}
+/* dfghjkgfhdgsfzfghjkljhkjfhgdghjkkkjf */
+.resault1{
+  display: flex; 
+  justify-content:start; 
+  align-items: center;
+   width: 1440px;
+  height: 100%;
+   background-image:url("./99px_ru_animacii_39673_cvetushie_vetki_sakuri_na_fone_nochnogo_neba_s.gif") ;
+      height: 350vh;
+    background-repeat: no-repeat;
+    background-size: cover;
+  flex-wrap: wrap;
+  gap: 40px;
+  margin:0  auto;
+}
+.fatima1{
+    width:300px ;
+    height:320px ;
+   border-radius: 10px;
+    
+    background-image: url("./video/99px_ru_animacii_12300_sobaka_s_dlinnimi_chernimi_ushami_i_buket_roz.gif");
+    position: relative;
+}
+.fatima1:hover{
+    width:310px ;
+    height:330px ;
+   border-radius: 15px;
+    
+  
+}
+.fatima1 img{
+    width:300px ;
+    height: 200px;
+    border-radius:10px ;
+   
+   
+}
+.fatima1 img:hover{
+    width:310px ;
+    height: 210px;
+    border-radius:10px ;
+   
+   
+}
+.card1{
+    display: flex;
+    justify-content:space-around ;
+    border-radius: 18px;
+    color: brown;
+}
+
+
+.card4{
+    display: flex;
+    justify-content:center ;
+}
+
+.update{
+    width: 200px;
+    height: 40px;
+  
+    color:#fff ;
+    border-radius: 10px;
+}
+.update:hover{
+    width: 210px;
+    height: 50px;
+
+    color:#fff ;
+    border-radius: 10px;
+}
+.robia{
+   
+   width: 40px;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   height:40px ;
+   border-radius: 25px; 
+    border: 1px solid red;
+   position: absolute;
+ top: 39px;
+ left: 15px;
+ text-align:center ;
+
+}
