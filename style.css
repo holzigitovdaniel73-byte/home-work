@@ -5,12 +5,13 @@
    width: 1440px;
   height: 100%;
   background-image:url("./99px_ru_animacii_39673_cvetushie_vetki_sakuri_na_fone_nochnogo_neba_s.gif") ;
-     height: 100vh;
+     
     background-repeat: no-repeat;
     background-size: cover;
   flex-wrap: wrap;
   gap: 40px;
   margin:0  auto;
+  justify-content: space-between;
 }
 .fatima{
     width:300px ;
@@ -65,14 +66,15 @@
   flex-wrap: wrap;
   gap: 40px;
   margin:0  auto;
+  justify-content: space-between;
 }
 .fatima1{
     width:300px ;
     height:320px ;
    border-radius: 10px;
-    
     background-image: url("./video/99px_ru_animacii_12300_sobaka_s_dlinnimi_chernimi_ushami_i_buket_roz.gif");
     position: relative;
+    
 }
 .fatima1:hover{
     width:310px ;
@@ -135,5 +137,22 @@
  top: 39px;
  left: 15px;
  text-align:center ;
+}
+.create input{
+    width: 300px;
+    height: 40px;
+    border: 2px solid rebeccapurple;
+    font-size: 22px;
+    text-align: center;
+}
 
+.terpet{
+    display: flex;
+    justify-content: space-around;
+    background-color: black;
+}
+.terpet a{
+    color: white;
+    text-decoration: none;
+    font-size: 30px;
 }

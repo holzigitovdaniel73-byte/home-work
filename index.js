@@ -64,6 +64,3 @@ products.map((item, index) => {
 getusers2()
 
 
-
-// thumbnail
-//<img src="${item.images[0].endsWith("3.webp") ? "https://png.pngtree.com/png-vector/20190820/ourmid/pngtree-no-image-vector-illustration-isolated-png-image_1694547.jpg" : item.images[0]}" alt="">

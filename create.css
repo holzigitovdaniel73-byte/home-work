@@ -1,0 +1,70 @@
+.header {
+   
+ width: 490px;
+ height: 40px;
+    gap: 50px;
+    background-color: black;
+    color: white;
+    font-size: 32px;
+}
+
+.card {
+    width: 500px;
+    height: 300px;
+    border: 2px solid rgb(236, 232, 232);
+    display: flex;
+ 
+    border-radius: 12px;
+box-shadow: 10px 10px 10px black;
+    color: white;
+    font-size: 32px;
+    text-align: center;
+    justify-content: space-around;
+    margin: 0 auto;
+}
+
+.terpet{
+    display: flex;
+    justify-content: space-around;
+    background-image: url(https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDoUFiDnxctWpTZ_KBgt83cQWyFNPZl9WasQ&s);
+}
+.terpet a{
+    text-align: center;
+}
+#send{
+    width: 200px;
+    background-color: green;
+    height: 45px;
+    border-radius: 10px;
+    color: white;
+    font-size: 22px;
+   
+    
+}
+.create{
+    display: flex;
+    flex-direction: column;
+
+}
+#input-1{
+    width: 400px;
+    height: 45px;
+    text-align: center;
+    font-size: 22px;
+    border-radius: 16px;
+    
+}
+#input-2{
+    width: 400px;
+    height: 45px;
+    text-align: center;
+    font-size: 22px;
+        border-radius: 16px;
+}
+#input-3{
+    width: 400px;
+    height: 45px;
+    text-align: center;
+    font-size: 22px;
+        border-radius: 16px;
+}
